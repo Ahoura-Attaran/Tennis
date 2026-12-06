@@ -1,4 +1,8 @@
+
+# Ignore compressed and environment files
 *.zip
 *.rar
 *.env
-Tennis Schema/tennis_data/Raw
+
+# Ignore local datasets
+/data/
