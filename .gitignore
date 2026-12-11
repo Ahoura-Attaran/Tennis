@@ -2,3 +2,7 @@
 *.rar
 *.env
 Tennis Schema/tennis_data/Raw
+.vscode/
+tenenv/
+__pycache__/
+*.pyc
